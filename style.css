@@ -1,99 +1,31 @@
-* {
+*{
     padding: 0;
     margin: 0;
     overflow: hidden;
 }
 
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    padding: 20px;
-    background-color: #89a1c8;
-
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f0f5e6; /* light olive background */
 }
-
-h2 {
-    text-align: center;
-    margin-bottom: 20px;
-    color: #232323;
-    font-weight: 600;
-}
-
-
-.toolbar {
-    background: (135deg, #3b92cb, #2353a5);;
-    padding: 12px;
-    border-radius: 12px;
-    display: flex;
-    gap: 10px;
-    border: none;
-    box-shadow: 0px 4px 12px rgba(7, 2, 31, 0.15);
-    margin-bottom: 15px;
-    position: sticky;
-    top: 10px;
-}
-
-
-.toolbar button {
-    padding: 8px 14px;
-    border: none;
-    background: linear-gradient(145deg, #2d147a, #4a3c86);
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 14px;
-    color: white;
-    font-weight: 500;
-    transition: all 0.2s ease;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-}
-
-.toolbar button:hover {
-    filter: brightness(1.1);
-}
-
-.toolbar button:active {
-    scale: 0.95;
-}
-
-
-.toolbar select {
-    padding: 8px 12px;
-    border-radius: 8px;
-    border: none;
-    background: linear-gradient(145deg, #2d147a, #4a3c86);
-    font-size: 14px;
-    cursor: pointer;
-    transition: 0.2s ease;
-    color: #fff;
-}
-
-.toolbar select:hover {
-    filter: brightness(1.1);
-}
-
-
-.hidden {
-    display: none;
-}
-
 
 #editor {
-    width: 93%;
-    margin-left: 18px;
-    margin-top: 18px;
-    height: 330px;
-    padding: 15px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #ffffff, #e0e7ff);
-    resize: none;
-    border: none;
-    font-size: 16px;
-    line-height: 1.5;
-    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
-    transition: all 0.2s ease;
-    color: #111;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #3b4d24; /* dark olive text */
+  background-color: #e6f0d4; /* light olive textarea */
+  border: 2px solid #a3b18a;
 }
 
-#editor:focus {
-    box-shadow: 0px 0px 8px rgba(81, 103, 201, 0.8);
-    outline: none;
+.toolbar .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.toolbar .btn:hover {
+  filter: brightness(1.2);
 }
